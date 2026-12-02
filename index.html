@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f3f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0a10" media="(prefers-color-scheme: dark)">
 <meta name="title" content="Film Posters of Iran | آرشیو پوسترهای سینمای ایران">
 <meta name="description" content="آرشیو پوستر فیلم‌های سینمایی ایرانی قبل و بعد از انقلاب؛ دربردارندهٔ آثار محمدعلی باطنی، محمدعلی حدت، محسن دولو، مسعود بهنام، مرتضی ممیز، ابراهیم حقیقی و دیگر طراحان گرافیک.">
 <meta name="keywords" content="پوستر فیلم, فیلم ایرانی, پوستر سینمایی, محمدعلی باطنی, محمدعلی حدت, محسن دولو، مسعود بهنام، مرتضی ممیز، ابراهیم حقیقی، قباد شیوا، فرشید مثقالی، جشنواره فیلم فجر، دانلود پوستر فیلم، عباس کیارستمی film posters of Iran, Iranian films">
@@ -39,29 +41,30 @@
 
 html {
 	scroll-behavior: smooth;
-	--body-background: light-dark(#f7f7fb, #0a0c11);
-	--body-background-accent: light-dark(#eef0f7, #12151c);
-	--body-foreground: light-dark(#181523, #f2f1f7);
-	--text-input-border: light-dark(#e3e1ee, #2d3340);
-	--card-background: light-dark(#ffffff, #161922);
-	--year-link-foreground: light-dark(#6b6a80, #9491a8);
-	--bar-color: light-dark(#a3123a, #e2496f);
-	--bar-hover-color: light-dark(#c41846, #ef5f83);
+	--body-background: light-dark(#f4f3f8, #0b0a10);
+	--body-background-accent: light-dark(#ecebf3, #14121a);
+	--body-foreground: light-dark(#16121f, #f3f1f8);
+	--text-input-border: light-dark(#e1deec, #2c2a38);
+	--card-background: light-dark(#ffffff, #16141d);
+	--year-link-foreground: light-dark(#6a6780, #9a97b0);
+	--bar-color: light-dark(#a1123b, #e04569);
+	--bar-hover-color: light-dark(#c01848, #f0608a);
 	--bar-color-soft: light-dark(#c9345a, #d94f77);
-	--gold-accent: light-dark(#b3892c, #d9a74a);
-	--svg-background: light-dark(#ffffff, #161922);
-	--svg-border-color: light-dark(#e3e1ee, #212632);
-	--active-filter: light-dark(#fbe4ea, #401322);
-	--shadow-sm: 0 1px 2px rgba(20,10,30,0.05), 0 1px 3px rgba(20,10,30,0.07);
-	--shadow-md: 0 4px 8px -2px rgba(20,10,30,0.09), 0 2px 4px -2px rgba(20,10,30,0.06);
-	--shadow-lg: 0 12px 20px -4px rgba(20,10,30,0.11), 0 4px 8px -4px rgba(20,10,30,0.07);
-	--shadow-xl: 0 24px 32px -8px rgba(20,10,30,0.16), 0 8px 12px -6px rgba(20,10,30,0.08);
+	--gold-accent: light-dark(#a87d22, #dcae52);
+	--svg-background: light-dark(#ffffff, #16141d);
+	--svg-border-color: light-dark(#e1deec, #24222f);
+	--active-filter: light-dark(#fbe4ea, #3d1423);
+	--shadow-sm: 0 1px 2px rgba(28,14,36,0.05), 0 2px 6px rgba(28,14,36,0.06);
+	--shadow-md: 0 6px 12px -3px rgba(28,14,36,0.10), 0 2px 4px -2px rgba(28,14,36,0.06);
+	--shadow-lg: 0 14px 24px -6px rgba(28,14,36,0.13), 0 4px 8px -4px rgba(28,14,36,0.07);
+	--shadow-xl: 0 26px 36px -10px rgba(28,14,36,0.20), 0 8px 12px -6px rgba(28,14,36,0.09);
 	--radius-sm: 8px;
 	--radius-md: 12px;
 	--radius-lg: 16px;
 	--radius-xl: 24px;
 	--transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 	--transition-spring: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+	--ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 ::selection {
@@ -521,7 +524,6 @@ input[type="text"]:focus {
 	overflow: hidden;
 }
 
-/* لوگو همیشه در قالب مربع — اندازه با زوم از طریق استایل اینلاین بزرگ می‌شود */
 .lightbox-image-wrapper.is-logo {
 	width: min(90vw, 90vh);
 	height: min(90vw, 90vh);
@@ -587,7 +589,6 @@ input[type="text"]:focus {
 	transform: scale(1);
 }
 
-/* Only the main lightbox photo — not the small icons inside .lightbox-info */
 .lightbox-image-wrapper img {
 	width: 100%;
 	height: 100%;
@@ -1095,7 +1096,7 @@ input[type="text"]:focus {
 .year-range-slider-track {
 	position: relative;
 	height: 28px;
-	direction: ltr; /* اسلایدر همیشه چپ=کم، راست=زیاد */
+	direction: ltr;
 }
 
 .year-range-slider-track .slider-bg {
@@ -1303,7 +1304,6 @@ input[type="text"]:focus {
 	scrollbar-color: light-dark(#cbd5e1, #475569) transparent;
 }
 
-/* نوار اسکرول مخفی وقتی نیاز نیست؛ در WebKit فقط وقتی overflow هست نشان داده می‌شود با auto */
 .sidebar-section-body::-webkit-scrollbar {
 	width: 5px;
 }
@@ -1315,7 +1315,6 @@ input[type="text"]:focus {
 	background: transparent;
 }
 
-/* گرادیان محو چسبیده به پایین ناحیهٔ قابل‌نمایش؛ فقط وقتی اسکرول به آخر نرسیده */
 .sidebar-section-body.has-overflow:not(.at-bottom) {
 	-webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 40px), transparent 100%);
 	mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 40px), transparent 100%);
@@ -2350,6 +2349,439 @@ html[style*="color-scheme: dark"] .profile-wiki-icon {
 	text-align: center;
 	padding: 40px 0;
 	font-size: 0.9rem;
+}
+
+body {
+	background-image:
+		radial-gradient(ellipse 900px 520px at 88% -8%, color-mix(in srgb, var(--bar-color) 9%, transparent), transparent 62%),
+		radial-gradient(ellipse 760px 480px at 6% 0%, color-mix(in srgb, var(--gold-accent) 7%, transparent), transparent 58%),
+		radial-gradient(ellipse 900px 600px at 50% 110%, color-mix(in srgb, var(--bar-color) 4%, transparent), transparent 60%);
+	text-rendering: optimizeLegibility;
+}
+
+body::before {
+	content: "";
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background: light-dark(rgba(30, 14, 40, 0.7), rgba(255, 255, 255, 0.6));
+	opacity: 0.05;
+	-webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+	mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+	-webkit-mask-size: 220px 220px;
+	mask-size: 220px 220px;
+}
+
+@supports (animation-timeline: scroll()) {
+	html::before {
+		content: "";
+		position: fixed;
+		top: 0;
+		inset-inline: 0;
+		height: 3px;
+		z-index: 101;
+		pointer-events: none;
+		background: linear-gradient(90deg, var(--gold-accent), var(--bar-color));
+		transform-origin: 100% 50%;
+		transform: scaleX(0);
+		animation: scroll-progress linear both;
+		animation-timeline: scroll(root block);
+	}
+}
+
+@keyframes scroll-progress {
+	to { transform: scaleX(1); }
+}
+
+.title-container h1,
+.item-title,
+.profile-header-type,
+.profile-header-name {
+	letter-spacing: 0;
+}
+
+.item-title {
+	line-height: 1.7;
+}
+
+.year-link {
+	font-weight: 400;
+}
+
+.counter-wrapper-desktop {
+	font-size: 0.88rem;
+	color: var(--year-link-foreground);
+	font-variant-numeric: tabular-nums;
+}
+
+#preloader {
+	background-image: radial-gradient(ellipse 60% 50% at 50% 42%, color-mix(in srgb, var(--bar-color) 11%, transparent), transparent 70%);
+	transition: opacity 0.3s ease-out, visibility 0.3s ease-out, transform 0.3s ease-out;
+}
+
+#preloader.fade-out {
+	transform: scale(1.03);
+}
+
+#preloader svg {
+	filter: drop-shadow(0 14px 26px color-mix(in srgb, var(--bar-color) 38%, transparent));
+	animation: preloader-float 2.6s ease-in-out infinite;
+}
+
+.loading-text {
+	letter-spacing: 0;
+	animation: preloader-pulse 1.8s ease-in-out infinite;
+}
+
+#skipLoading {
+	transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+#skipLoading:hover {
+	opacity: 1 !important;
+	transform: translateY(-1px);
+}
+
+@keyframes preloader-float {
+	0%, 100% { transform: translateY(0); }
+	50% { transform: translateY(-6px); }
+}
+
+@keyframes preloader-pulse {
+	0%, 100% { opacity: 0.55; }
+	50% { opacity: 1; }
+}
+
+@media (min-width: 769px) {
+	.search-bar-inner {
+		border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+	}
+}
+
+input[type="text"] {
+	transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+input[type="text"]:focus {
+	box-shadow:
+		0 0 0 4px color-mix(in srgb, var(--bar-color) 16%, transparent),
+		0 6px 18px -6px color-mix(in srgb, var(--bar-color) 30%, transparent);
+}
+
+.title-container h1 {
+	background: linear-gradient(95deg, var(--body-foreground) 30%, var(--bar-color) 130%);
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+.toggle-switch::before,
+.triple-switch::before,
+.theme-switch::before {
+	background-image: linear-gradient(135deg, var(--bar-hover-color), var(--bar-color));
+}
+
+.toggle-switch:hover,
+.triple-switch:hover,
+.theme-switch:hover {
+	border-color: color-mix(in srgb, var(--bar-color) 35%, transparent);
+}
+
+.similar-chars-toggle input[type="checkbox"],
+input[type="checkbox"] {
+	accent-color: var(--bar-color);
+}
+
+.options-toggle-desktop {
+	transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+@keyframes card-reveal {
+	from { opacity: 0; transform: translateY(18px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+.item-card {
+	animation: card-reveal 0.65s var(--ease-out) backwards;
+	transition: transform 0.45s var(--ease-out), box-shadow 0.45s var(--ease-out), border-color 0.3s ease;
+}
+
+.item-card:nth-child(2) { animation-delay: 0.04s; }
+.item-card:nth-child(3) { animation-delay: 0.08s; }
+.item-card:nth-child(4) { animation-delay: 0.12s; }
+.item-card:nth-child(5) { animation-delay: 0.16s; }
+.item-card:nth-child(6) { animation-delay: 0.20s; }
+.item-card:nth-child(7) { animation-delay: 0.24s; }
+.item-card:nth-child(8) { animation-delay: 0.28s; }
+.item-card:nth-child(9) { animation-delay: 0.32s; }
+.item-card:nth-child(10) { animation-delay: 0.36s; }
+.item-card:nth-child(11) { animation-delay: 0.40s; }
+.item-card:nth-child(12) { animation-delay: 0.44s; }
+
+.item-card::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	inset-inline: 0;
+	height: 3px;
+	background: linear-gradient(90deg, var(--bar-color), var(--gold-accent));
+	transform: scaleX(0);
+	transition: transform 0.45s var(--ease-out);
+	pointer-events: none;
+	z-index: 6;
+}
+
+.item-card:hover::after {
+	transform: scaleX(1);
+}
+
+.item-card:hover {
+	box-shadow:
+		0 28px 44px -16px color-mix(in srgb, var(--bar-color) 24%, transparent),
+		var(--shadow-xl);
+}
+
+@media (min-width: 769px) {
+	.item-card:hover {
+		transform: translateY(-7px) scale(1.015);
+	}
+}
+
+.item-image {
+	transition: filter 0.3s, transform 0.6s var(--ease-out);
+}
+
+.item-card:hover .item-image {
+	transform: scale(1.035);
+}
+
+.item-card:not(.light-text):not(.dark-text) .image-container {
+	background: light-dark(#ecebf3, #1e1c27);
+	box-shadow:
+		0 1px 2px rgba(20, 10, 30, 0.12),
+		0 8px 18px -8px rgba(20, 10, 30, 0.28);
+}
+
+.item-card:not(.light-text):not(.dark-text) .item-title a {
+	transition: color 0.2s ease;
+}
+
+.item-card:not(.light-text):not(.dark-text) .item-title a:hover {
+	color: var(--bar-color) !important;
+}
+
+.item-designer a,
+.item-links a {
+	transition: color 0.2s ease;
+}
+
+.item-designer a:hover,
+.item-links a:hover {
+	color: var(--bar-color);
+	text-decoration: none;
+}
+
+.logo-indicator {
+	box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.18), 0 0 8px rgba(76, 175, 80, 0.5);
+}
+
+.download-btn {
+	transform: translateY(6px);
+	transition: opacity 0.3s ease, transform 0.35s var(--ease-out), background-color 0.2s ease;
+}
+
+.image-container:hover .download-btn {
+	transform: translateY(0);
+}
+
+.image-container:hover .download-btn:hover {
+	transform: translateY(0) scale(1.06);
+	background-color: var(--bar-color);
+}
+
+#film-links {
+	transition: background-color 0.2s ease;
+}
+
+.reset-all-filters-btn:active,
+.applyRange:active,
+.collab-stats-btn:active,
+#resetSearch:active,
+.options-toggle-desktop:active,
+#toTop:active {
+	transform: translateY(0) scale(0.97);
+}
+
+#toTop {
+	background-image: linear-gradient(135deg, var(--bar-color), var(--bar-hover-color));
+	box-shadow:
+		0 6px 18px color-mix(in srgb, var(--bar-color) 38%, transparent),
+		inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+#desktopSidebarToggleButton {
+	border: 1px solid light-dark(rgba(24, 21, 35, 0.06), rgba(255, 255, 255, 0.07));
+	transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+#desktopSidebarToggleButton:hover {
+	transform: translateY(-1px);
+}
+
+.sidebar {
+	background-image: linear-gradient(180deg, color-mix(in srgb, var(--bar-color) 4%, transparent), transparent 220px);
+}
+
+.sidebar-section-header {
+	border: 1px solid transparent;
+}
+
+.sidebar-section-header:hover {
+	background-color: light-dark(#e9e8f1, #262431);
+}
+
+.sidebar-section.has-filter .sidebar-section-header {
+	border-color: color-mix(in srgb, var(--bar-color) 30%, transparent);
+}
+
+.designer-item,
+.director-item,
+.year-item,
+.letter-item,
+.genre-item,
+.actor-item,
+.studio-item {
+	transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.25s ease, transform 0.2s var(--ease-out), border-color 0.2s ease;
+}
+
+.designer-item:hover,
+.director-item:hover,
+.year-item:hover,
+.letter-item:hover,
+.genre-item:hover,
+.actor-item:hover,
+.studio-item:hover {
+	border-color: transparent;
+}
+
+.designer-item:active,
+.director-item:active,
+.year-item:active,
+.letter-item:active,
+.genre-item:active,
+.actor-item:active,
+.studio-item:active {
+	transform: scale(0.96);
+}
+
+.year-range-slider-track input[type="range"]::-webkit-slider-thumb {
+	box-shadow: 0 2px 8px color-mix(in srgb, var(--bar-color) 45%, transparent);
+	transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.year-range-slider-track input[type="range"]::-webkit-slider-thumb:hover {
+	transform: scale(1.15);
+}
+
+.year-range-slider-track input[type="range"]::-moz-range-thumb {
+	box-shadow: 0 2px 8px color-mix(in srgb, var(--bar-color) 45%, transparent);
+}
+
+.year-range-inputs select:focus {
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--bar-color) 18%, transparent);
+}
+
+.profile-header-inner {
+	background: linear-gradient(135deg, var(--card-background) 0%, color-mix(in srgb, var(--bar-color) 7%, var(--card-background)) 100%);
+	border-inline-start: 3px solid var(--bar-color);
+}
+
+.tooltip .tooltiptext {
+	opacity: 0;
+	transition: opacity 0.2s ease, visibility 0s linear 0.2s;
+}
+
+.tooltip:hover .tooltiptext {
+	transition: opacity 0.2s ease 0.3s, visibility 0s linear 0.3s;
+}
+
+.lightbox.active .lightbox-button:hover {
+	background: rgba(255, 255, 255, 0.14);
+	transform: scale(1.06);
+	transition-delay: 0s;
+}
+
+.lightbox-info {
+	background-image: linear-gradient(180deg, rgba(34, 24, 42, 0.55), rgba(12, 10, 18, 0.2));
+	border-top: 2px solid var(--bar-color);
+}
+
+.lightbox-info h2 {
+	line-height: 1.5;
+	font-weight: 800;
+	letter-spacing: 0;
+}
+
+.lightbox-view-switch span {
+	transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+@keyframes overlay-in {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+@keyframes modal-in {
+	from { opacity: 0; transform: translateY(18px) scale(0.98); }
+	to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.collab-modal-overlay {
+	animation: overlay-in 0.25s ease both;
+}
+
+.collab-modal {
+	animation: modal-in 0.4s var(--ease-out) both;
+}
+
+.collab-list-item {
+	transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-out);
+}
+
+.collab-list-item:hover {
+	transform: translateX(-3px);
+}
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+[role="button"]:focus-visible,
+input[type="checkbox"]:focus-visible,
+input[type="color"]:focus-visible,
+.toggle-switch:focus-visible,
+.triple-switch:focus-visible {
+	outline: 2px solid var(--bar-color) !important;
+	outline-offset: 3px;
+	border-radius: var(--radius-sm);
+}
+
+.lightbox a:focus-visible,
+.lightbox button:focus-visible {
+	outline-color: #fff !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		animation-delay: 0s !important;
+		transition-duration: 0.01ms !important;
+		transition-delay: 0s !important;
+		scroll-behavior: auto !important;
+	}
 }
 </style>
 <script>
