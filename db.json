@@ -1812,7 +1812,8 @@
 				"Q3183120",
 				"Q5953102",
 				"Q5943690",
-				"Q5943819"
+				"Q5943819",
+				"Q5952600"
 			],
 			"posters": [
 				{
@@ -4705,7 +4706,8 @@
 				"Q272144",
 				"Q2821692",
 				"Q110339888",
-				"Q17993049"
+				"Q17993049",
+				"Q5947203"
 			],
 			"posters": [
 				{
@@ -76852,6 +76854,7 @@
 		"Q2821692": {
 			"id": "Q2821692",
 			"sitelinks": {
+				"enwiki": "Abolfazl Poorarab",
 				"fawiki": "ابوالفضل پورعرب"
 			},
 			"labels": {
@@ -77855,7 +77858,7 @@
 			"id": "Q3428947",
 			"sitelinks": {
 				"enwiki": "Reza Shafiei-Jam",
-				"fawiki": "رضا شفیعی جم"
+				"fawiki": "رضا شفیعی‌جم"
 			},
 			"labels": {
 				"en": "Reza Shafiei-Jam",
@@ -82012,7 +82015,7 @@
 		"Q5948979": {
 			"id": "Q5948979",
 			"sitelinks": {
-				"enwiki": "Mehraneh Mahin Torabi",
+				"enwiki": "Mehraneh Mahintorabi",
 				"fawiki": "مهرانه مهین‌ترابی"
 			},
 			"labels": {
@@ -82783,6 +82786,7 @@
 		"Q5953940": {
 			"id": "Q5953940",
 			"sitelinks": {
+				"enwiki": "Mahbubeh Bayat",
 				"fawiki": "محبوبه بیات"
 			},
 			"labels": {
