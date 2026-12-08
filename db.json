@@ -48393,7 +48393,7 @@
 		"Q14756842": {
 			"id": "Q14756842",
 			"sitelinks": {
-				"fawiki": "هیچکی بابا نمی‌شه"
+				"fawiki": "هیچکی بابا نمیشه"
 			},
 			"labels": {
 				"en": "No One Can be My Dad",
@@ -77078,6 +77078,7 @@
 		"Q3016194": {
 			"id": "Q3016194",
 			"sitelinks": {
+				"enwiki": "Dariush Farhang",
 				"fawiki": "داریوش فرهنگ"
 			},
 			"labels": {
@@ -77672,6 +77673,7 @@
 		"Q3336235": {
 			"id": "Q3336235",
 			"sitelinks": {
+				"enwiki": "Nasser Hashemi",
 				"fawiki": "ناصر هاشمی"
 			},
 			"labels": {
@@ -77999,7 +78001,9 @@
 		},
 		"Q3857330": {
 			"id": "Q3857330",
-			"sitelinks": {},
+			"sitelinks": {
+				"enwiki": "Mikado Film"
+			},
 			"labels": {
 				"en": "Mikado Film"
 			}
@@ -80913,7 +80917,7 @@
 		"Q5941048": {
 			"id": "Q5941048",
 			"sitelinks": {
-				"enwiki": "Rabeh Oskouie",
+				"enwiki": "Rabe'e Oskouie",
 				"fawiki": "رابعه اسکویی"
 			},
 			"labels": {
